@@ -1,17 +1,17 @@
 {
   "site": "AI薅羊毛日报",
-  "exportedAt": "2026-12-09T01:58:04.000Z",
+  "exportedAt": "2026-12-09T13:45:00.000Z",
   "issues": [
     {
       "id": 41,
       "kind": "main",
       "label": "2026-12-09 主刊",
       "startedAt": "2026-12-09T00:58:30.955Z",
-      "finishedAt": "2026-12-09T01:12:08.239Z",
+      "finishedAt": "2026-12-09T13:40:03.365Z",
       "status": "published",
-      "dealCount": 13,
+      "dealCount": 14,
       "error": null,
-      "summary": "第 41 期：S级 13 条（AI/软件 6 条 · 海外 1 条 · 免费Token 6 条），新分类：Crypto 0 条 · U卡 1 条 · 海外银行 0 条 · VPS云服务 2 条；亮点：Devin 初创计划 $15K 额度、讯飞星火 X2.6 新用户 10 亿 Tokens、Meta Muse Ember 1.1 免费至 12/15、Prior Labs 新号前 14 天 2000 万 Token、腾讯云 TRTC 1000 分钟 AI 语音包。Pi 生成 16 条 / 人工兜底 0 条。注：TRTC 1000 分钟包经腾讯云官方文档实读确认后收录；Coarena 每日额度数字无官方支撑、Runable 每日 1500 credits 属付费档权益、Gamma 400 credits 官方定价页未见、MusicBuddy/豆包教师/Merry Shipmas $100/OpenClaw 均未在官方页核实，未收录；Epic 接档游戏仍为神秘游戏占位、名称未公布。"
+      "summary": "第 41 期：S级 13 条（AI/软件 6 条 · 海外 1 条 · 免费Token 6 条），新分类：Crypto 0 条 · U卡 1 条 · 海外银行 0 条 · VPS云服务 2 条；亮点：Devin 初创计划 $15K 额度、讯飞星火 X2.6 新用户 10 亿 Tokens、Meta Muse Ember 1.1 免费至 12/15、Prior Labs 新号前 14 天 2000 万 Token、腾讯云 TRTC 1000 分钟 AI 语音包。Pi 生成 16 条 / 人工兜底 0 条。注：TRTC 1000 分钟包经腾讯云官方文档实读确认后收录；Coarena 每日额度数字无官方支撑、Runable 每日 1500 credits 属付费档权益、Gamma 400 credits 官方定价页未见、MusicBuddy/豆包教师/Merry Shipmas $100/OpenClaw 均未在官方页核实，未收录；Epic 接档游戏仍为神秘游戏占位、名称未公布。另手动补收 1 条：阿里 Qoder 白送 4 核 8G 云电脑＋试用期每日签到领 100 Credits（freetoken，狗爸爸投稿定版）。"
     },
     {
       "id": 40,
@@ -12863,6 +12863,29 @@
         "在活动期内（2026-01-01 至 2027-03-31）申请 Crypto.com Visa Signature 信用卡",
         "根据卡片档位在 90 天内完成指定消费：Midnight $1,500 / Ruby $2,000 / Indigo/Jade 及以上 $5,000",
         "自动获得对应档位 CRO 奖励（$100–$300）"
+      ]
+    },
+    {
+      "id": 541,
+      "title": "阿里 Qoder 白送 4 核 8G 云电脑，每天签到领 AI 编程额度",
+      "benefit": "注册即送 300 Credits＋14 天 Pro 试用，试用期桌面端每天签到再领 100 Credits；QBot 自带 4 核 CPU/8G 内存/30G 硬盘云电脑，本地关机云端照常跑",
+      "category": "freetoken",
+      "subcategory": "AI额度",
+      "tier": "S",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-09T13:40:03.336Z",
+      "eligibility": "注册 Qoder 账号即可；学生认证另领 300 元券抵一个月专业版；订阅用户 12 月 2–17 日可另领 1000 QBot 专属 Credits",
+      "regionAvailability": "全球可用",
+      "riskNote": "Credits 仅限 Qoder 应用内消耗，不是 API Key，不能当 API 额度导出使用；云电脑靠 Credits 运转、休眠也按秒扣费，须删光全部 QBot 或等 30 天自动释放才停扣，不是永久免费 VPS；0 额度账号建不了 QBot；每笔签到 Credits 30 天过期。",
+      "sourceQuote": "信源：X 帖（@fzc8848848）＋Qoder 官网 qoder.com。帖文：阿里新出云端开发工具 Qoder，注册直接送 4 核 8G 云主机，还 300 Credits，每天签到再领 100；学生认证还能领 300 元代金券。",
+      "sourceTier": "B",
+      "sourceUrl": "https://x.com/fzc8848848/status/2128311413995159631",
+      "status": "进行中",
+      "steps": [
+        "访问 qoder.com 注册账号，领取 300 Credits 与 14 天 Pro 试用",
+        "试用期间打开桌面端每日签到领 100 Credits（每笔 30 天内有效）",
+        "在 QBot 中创建云端 AI 团队，自带 4 核 8G 内存/30G 硬盘 Ubuntu 云电脑常驻运行"
       ]
     }
   ]

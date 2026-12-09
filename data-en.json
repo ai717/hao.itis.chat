@@ -1,17 +1,17 @@
 {
   "site": "AI Deals Daily",
-  "exportedAt": "2026-12-09T01:58:04.000Z",
+  "exportedAt": "2026-12-09T13:45:00.000Z",
   "issues": [
     {
       "id": 41,
       "kind": "main",
       "label": "2026-12-09 Main Issue",
       "startedAt": "2026-12-09T00:58:30.955Z",
-      "finishedAt": "2026-12-09T01:12:08.239Z",
+      "finishedAt": "2026-12-09T13:40:03.365Z",
       "status": "published",
-      "dealCount": 13,
+      "dealCount": 14,
       "error": null,
-      "summary": "Issue 41: S-tier 13 items (AI/Software 6 items · Overseas 1 item · Free Token 6 items), New categories: Crypto 0 items · U Card 1 item · Overseas Banks 0 items · VPS Cloud Services 2 items; Highlights: Devin Startup Plan $15K quota, iFlytek Spark X2.6 new users 1 billion Tokens, Meta Muse Ember 1.1 free until 12/15, Prior Labs new accounts first 14 days 20 million Tokens, Tencent Cloud TRTC 1000-minute AI Voice Package. Pi generated 16 items / Manual fallback 0 items. Note: TRTC 1000-minute package included after verification via Tencent Cloud official documentation; Coarena daily quota figures lack official support, Runable daily 1500 credits belong to paid tier benefits, Gamma 400 credits not found on official pricing page, MusicBuddy/Doubao Teacher/Merry Shipmas $100/OpenClaw all not verified on official pages, not included; Epic follow-up game still mystery game placeholder, name not announced."
+      "summary": "Issue 41: S-tier 13 items (AI/Software 6 items · Overseas 1 item · Free Token 6 items), New categories: Crypto 0 items · U Card 1 item · Overseas Banks 0 items · VPS Cloud Services 2 items; Highlights: Devin Startup Plan $15K quota, iFlytek Spark X2.6 new users 1 billion Tokens, Meta Muse Ember 1.1 free until 12/15, Prior Labs new accounts first 14 days 20 million Tokens, Tencent Cloud TRTC 1000-minute AI Voice Package. Pi generated 16 items / Manual fallback 0 items. Note: TRTC 1000-minute package included after verification via Tencent Cloud official documentation; Coarena daily quota figures lack official support, Runable daily 1500 credits belong to paid tier benefits, Gamma 400 credits not found on official pricing page, MusicBuddy/Doubao Teacher/Merry Shipmas $100/OpenClaw all not verified on official pages, not included; Epic follow-up game still mystery game placeholder, name not announced. Plus 1 manually added item: Alibaba Qoder free 4-core 8G cloud PC + 100 Credits per daily check-in during the trial (freetoken, user submission, finalized)."
     },
     {
       "id": 40,
@@ -12865,6 +12865,29 @@
         "Apply for Crypto.com Visa Signature credit card during the promotion period (2026-01-01 to 2027-03-31)",
         "Complete required spending within 90 days based on card tier: Midnight $1,500 / Ruby $2,000 / Indigo/Jade and above $5,000",
         "Automatically receive corresponding tier CRO rewards ($100–$300)"
+      ]
+    },
+    {
+      "id": 541,
+      "title": "Alibaba Qoder Gives Away 4-Core 8G Cloud PC Free, Daily Check-In for AI Coding Credits",
+      "benefit": "Get 300 Credits + 14-day Pro trial upon registration; during trial, daily check-in on desktop for another 100 Credits; QBot comes with 4-core CPU/8G RAM/30G disk cloud computer, keeps running in cloud even when local machine is off",
+      "category": "freetoken",
+      "subcategory": "AI Credits",
+      "tier": "S",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-09T13:40:03.336Z",
+      "eligibility": "Register Qoder account to qualify; student verification gets an extra 300 yuan coupon covering one month of Pro; subscribers can claim an extra 1000 QBot-exclusive Credits Dec 2-17",
+      "regionAvailability": "Available worldwide",
+      "riskNote": "Credits only consumable within Qoder app, not an API Key, cannot be exported as API quota; cloud computer runs on Credits, billed per second even when suspended; must delete all QBots or wait 30 days for auto-release to stop billing, not a permanent free VPS; zero-credit accounts cannot create QBot; each check-in Credits expires in 30 days.",
+      "sourceQuote": "信源：X 帖（@fzc8848848）＋Qoder 官网 qoder.com。帖文：阿里新出云端开发工具 Qoder，注册直接送 4 核 8G 云主机，还 300 Credits，每天签到再领 100；学生认证还能领 300 元代金券。",
+      "sourceTier": "B",
+      "sourceUrl": "https://x.com/fzc8848848/status/2128311413995159631",
+      "status": "进行中",
+      "steps": [
+        "Visit qoder.com to register account, claim 300 Credits and 14-day Pro trial",
+        "During trial, open desktop client daily to check in for 100 Credits (each valid for 30 days)",
+        "Create cloud AI team in QBot, comes with 4-core 8G RAM/30G disk Ubuntu cloud computer running persistently"
       ]
     }
   ]
