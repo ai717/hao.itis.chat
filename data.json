@@ -1,17 +1,17 @@
 {
   "site": "AI薅羊毛日报",
-  "exportedAt": "2026-12-09T13:45:00.000Z",
+  "exportedAt": "2026-12-09T14:42:21.000Z",
   "issues": [
     {
       "id": 41,
       "kind": "main",
       "label": "2026-12-09 主刊",
       "startedAt": "2026-12-09T00:58:30.955Z",
-      "finishedAt": "2026-12-09T13:40:03.365Z",
+      "finishedAt": "2026-12-09T14:40:41.878Z",
       "status": "published",
-      "dealCount": 14,
+      "dealCount": 15,
       "error": null,
-      "summary": "第 41 期：S级 13 条（AI/软件 6 条 · 海外 1 条 · 免费Token 6 条），新分类：Crypto 0 条 · U卡 1 条 · 海外银行 0 条 · VPS云服务 2 条；亮点：Devin 初创计划 $15K 额度、讯飞星火 X2.6 新用户 10 亿 Tokens、Meta Muse Ember 1.1 免费至 12/15、Prior Labs 新号前 14 天 2000 万 Token、腾讯云 TRTC 1000 分钟 AI 语音包。Pi 生成 16 条 / 人工兜底 0 条。注：TRTC 1000 分钟包经腾讯云官方文档实读确认后收录；Coarena 每日额度数字无官方支撑、Runable 每日 1500 credits 属付费档权益、Gamma 400 credits 官方定价页未见、MusicBuddy/豆包教师/Merry Shipmas $100/OpenClaw 均未在官方页核实，未收录；Epic 接档游戏仍为神秘游戏占位、名称未公布。另手动补收 1 条：阿里 Qoder 白送 4 核 8G 云电脑＋试用期每日签到领 100 Credits（freetoken，狗爸爸投稿定版）。"
+      "summary": "第 41 期：S级 13 条（AI/软件 6 条 · 海外 1 条 · 免费Token 6 条），新分类：Crypto 0 条 · U卡 1 条 · 海外银行 0 条 · VPS云服务 2 条；亮点：Devin 初创计划 $15K 额度、讯飞星火 X2.6 新用户 10 亿 Tokens、Meta Muse Ember 1.1 免费至 12/15、Prior Labs 新号前 14 天 2000 万 Token、腾讯云 TRTC 1000 分钟 AI 语音包。Pi 生成 16 条 / 人工兜底 0 条。注：TRTC 1000 分钟包经腾讯云官方文档实读确认后收录；Coarena 每日额度数字无官方支撑、Runable 每日 1500 credits 属付费档权益、Gamma 400 credits 官方定价页未见、MusicBuddy/豆包教师/Merry Shipmas $100/OpenClaw 均未在官方页核实，未收录；Epic 接档游戏仍为神秘游戏占位、名称未公布。另手动补收 1 条：阿里 Qoder 白送 4 核 8G 云电脑＋试用期每日签到领 100 Credits（freetoken，狗爸爸投稿定版）。另手动补收 1 条：Meta AI Vibes 0 元做 AI 短视频，写一句话或上传图直接发 Instagram（ai，狗爸爸投稿定版）。"
     },
     {
       "id": 40,
@@ -12886,6 +12886,29 @@
         "访问 qoder.com 注册账号，领取 300 Credits 与 14 天 Pro 试用",
         "试用期间打开桌面端每日签到领 100 Credits（每笔 30 天内有效）",
         "在 QBot 中创建云端 AI 团队，自带 4 核 8G 内存/30G 硬盘 Ubuntu 云电脑常驻运行"
+      ]
+    },
+    {
+      "id": 542,
+      "title": "Meta AI Vibes：0 元做 AI 短视频，写一句话或上传图直接发 Instagram",
+      "benefit": "完全免费：输入一句话或上传图片即可生成 2–10 秒 AI 短视频，可加音乐、台词配音对口型、混剪他人作品，生成后一键分享到 Instagram Reels / Facebook Stories；每日有免费上限（官方未公布具体数字），适合零成本测试短视频内容",
+      "category": "ai",
+      "subcategory": "生成额度",
+      "tier": "S",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-09T14:40:41.802Z",
+      "eligibility": "持有 Meta AI 支持地区账号即可，在 Meta AI 应用、meta.ai 或独立 Vibes 应用中使用",
+      "regionAvailability": "仅限支持地区（不含中国大陆）",
+      "riskNote": "Meta AI 仅在支持地区可用，中国大陆不可用，需支持地区的账号与网络环境；单条片长 2–10 秒，做不了长视频；画质偏日常向，不适合专业成片；免费每日上限官方未公布具体数字，以应用内实际提示为准。",
+      "sourceQuote": "信源：X 帖（@MUMUAI66）。帖文：Meta AI 应用里的 Vibes 支持文字/图片生成短片，可加台词、音乐、混剪，生成后一键发 IG/FB。免费每日有用量上限，适合零成本测试短视频内容。",
+      "sourceTier": "B",
+      "sourceUrl": "https://x.com/MUMUAI66/status/2129036507080212732",
+      "status": "进行中",
+      "steps": [
+        "在支持地区打开 Meta AI 应用（或 meta.ai、独立 Vibes 应用），进入 Vibes",
+        "输入一句话描述或上传图片，生成 2–10 秒短片，可加音乐、台词配音对口型或混剪他人作品",
+        "生成后一键分享到 Instagram Reels 或 Facebook Stories"
       ]
     }
   ]

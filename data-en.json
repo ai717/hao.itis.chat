@@ -1,17 +1,17 @@
 {
   "site": "AI Deals Daily",
-  "exportedAt": "2026-12-09T13:45:00.000Z",
+  "exportedAt": "2026-12-09T14:42:21.000Z",
   "issues": [
     {
       "id": 41,
       "kind": "main",
       "label": "2026-12-09 Main Issue",
       "startedAt": "2026-12-09T00:58:30.955Z",
-      "finishedAt": "2026-12-09T13:40:03.365Z",
+      "finishedAt": "2026-12-09T14:40:41.878Z",
       "status": "published",
-      "dealCount": 14,
+      "dealCount": 15,
       "error": null,
-      "summary": "Issue 41: S-tier 13 items (AI/Software 6 items · Overseas 1 item · Free Token 6 items), New categories: Crypto 0 items · U Card 1 item · Overseas Banks 0 items · VPS Cloud Services 2 items; Highlights: Devin Startup Plan $15K quota, iFlytek Spark X2.6 new users 1 billion Tokens, Meta Muse Ember 1.1 free until 12/15, Prior Labs new accounts first 14 days 20 million Tokens, Tencent Cloud TRTC 1000-minute AI Voice Package. Pi generated 16 items / Manual fallback 0 items. Note: TRTC 1000-minute package included after verification via Tencent Cloud official documentation; Coarena daily quota figures lack official support, Runable daily 1500 credits belong to paid tier benefits, Gamma 400 credits not found on official pricing page, MusicBuddy/Doubao Teacher/Merry Shipmas $100/OpenClaw all not verified on official pages, not included; Epic follow-up game still mystery game placeholder, name not announced. Plus 1 manually added item: Alibaba Qoder free 4-core 8G cloud PC + 100 Credits per daily check-in during the trial (freetoken, user submission, finalized)."
+      "summary": "Issue 41: S-tier 13 items (AI/Software 6 items · Overseas 1 item · Free Token 6 items), New categories: Crypto 0 items · U Card 1 item · Overseas Banks 0 items · VPS Cloud Services 2 items; Highlights: Devin Startup Plan $15K quota, iFlytek Spark X2.6 new users 1 billion Tokens, Meta Muse Ember 1.1 free until 12/15, Prior Labs new accounts first 14 days 20 million Tokens, Tencent Cloud TRTC 1000-minute AI Voice Package. Pi generated 16 items / Manual fallback 0 items. Note: TRTC 1000-minute package included after verification via Tencent Cloud official documentation; Coarena daily quota figures lack official support, Runable daily 1500 credits belong to paid tier benefits, Gamma 400 credits not found on official pricing page, MusicBuddy/Doubao Teacher/Merry Shipmas $100/OpenClaw all not verified on official pages, not included; Epic follow-up game still mystery game placeholder, name not announced. Plus 1 manually added item: Alibaba Qoder free 4-core 8G cloud PC + 100 Credits per daily check-in during the trial (freetoken, user submission, finalized). Plus 1 manually added item: Meta AI Vibes — create AI short videos for $0, write a sentence or upload an image and post directly to Instagram (ai, user submission, finalized)."
     },
     {
       "id": 40,
@@ -12888,6 +12888,29 @@
         "Visit qoder.com to register account, claim 300 Credits and 14-day Pro trial",
         "During trial, open desktop client daily to check in for 100 Credits (each valid for 30 days)",
         "Create cloud AI team in QBot, comes with 4-core 8G RAM/30G disk Ubuntu cloud computer running persistently"
+      ]
+    },
+    {
+      "id": 542,
+      "title": "Meta AI Vibes: Make AI Short Videos for $0, Write a Sentence or Upload an Image and Post Directly to Instagram",
+      "benefit": "Completely free: enter a sentence or upload an image to generate a 2–10 second AI short video; add music, dialogue voiceover with lip-sync, or remix others' works, then share to Instagram Reels / Facebook Stories in one click after generation; there is a daily free limit (the official specific number is not disclosed), suitable for zero-cost testing of short video content",
+      "category": "ai",
+      "subcategory": "Generation Credits",
+      "tier": "S",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-09T14:40:41.802Z",
+      "eligibility": "You only need an account from a Meta AI supported region; use it in the Meta AI app, on meta.ai, or in the standalone Vibes app",
+      "regionAvailability": "Supported regions only (excluding mainland China)",
+      "riskNote": "Meta AI is only available in supported regions and is not available in mainland China; a supported-region account and network environment are required; each clip is 2–10 seconds, so it cannot make long videos; quality leans casual and is not suitable for professional productions; the official specific number for the free daily limit is not disclosed, so the actual in-app prompt applies.",
+      "sourceQuote": "信源：X 帖（@MUMUAI66）。帖文：Meta AI 应用里的 Vibes 支持文字/图片生成短片，可加台词、音乐、混剪，生成后一键发 IG/FB。免费每日有用量上限，适合零成本测试短视频内容。",
+      "sourceTier": "B",
+      "sourceUrl": "https://x.com/MUMUAI66/status/2129036507080212732",
+      "status": "进行中",
+      "steps": [
+        "Open the Meta AI app in a supported region (or meta.ai, or the standalone Vibes app) and enter Vibes",
+        "Enter a sentence description or upload an image to generate a 2–10 second short clip; you can add music, dialogue voiceover with lip-sync, or remix others' works",
+        "Share to Instagram Reels or Facebook Stories in one click after generation"
       ]
     }
   ]
