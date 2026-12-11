@@ -1,7 +1,18 @@
 {
   "site": "AI Deals Daily",
-  "exportedAt": "2026-12-10T02:02:12.000Z",
+  "exportedAt": "2026-12-11T01:54:34.000Z",
   "issues": [
+    {
+      "id": 43,
+      "kind": "main",
+      "label": "2026-12-11 Main Issue",
+      "startedAt": "2026-12-11T00:58:31.217Z",
+      "finishedAt": "2026-12-11T01:02:18.848Z",
+      "status": "published",
+      "dealCount": 9,
+      "error": null,
+      "summary": "Issue 43: Mainly covers recent LazyCat AI additions and free-llm-intel changes, S-tier 20 items (AI/Software 6 · Overseas 2 · Free Tokens 12), 7 curated; New categories: Crypto 1 · U-Card 1 · Overseas Banks 1 · VPS Cloud Services 3. Pi generated 27 / Human fallback 0"
+    },
     {
       "id": 42,
       "kind": "main",
@@ -13290,6 +13301,213 @@
         "Log in to Tencent Cloud console to activate OCR service",
         "Automatically claim 1000 free resource package on the 1st of each month",
         "Call general/ID card/receipt and other interfaces within the month to use quota"
+      ]
+    },
+    {
+      "id": 559,
+      "title": "HeyDeer AI Code Review Free Tier: First month 1,000 credits, then 300 per month, includes private repos",
+      "benefit": "Get free AI code review and fix credits, supports private repos with unlimited developers.",
+      "category": "ai",
+      "subcategory": "Cloud & Dev",
+      "tier": "S",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-11T01:02:18.790Z",
+      "eligibility": "Any developer, sign up and use immediately, no credit card required.",
+      "regionAvailability": "Requires overseas IP",
+      "riskNote": "First month 1,000 credits, resets to 300 credits per month from second month; public repo reviews free within fair use quota, may be limited if exceeded.",
+      "sourceQuote": "信源：懒猫 AI。Free 工作区（$0/月，无需信用卡）首月含 1,000 credits，之后每月 300 credits，用于 GitHub PR 的 AI 代码审查与修复；含私有仓库、不限开发者人数；公开仓库的审查在合理使用额度内另免费",
+      "sourceTier": "C",
+      "sourceUrl": "https://lanmao.ai/go/heydeer-free-300-monthly-credits-code-review",
+      "status": "进行中",
+      "steps": [
+        "Visit HeyDeer official website to register free workspace",
+        "Link GitHub repositories (including private repos)",
+        "Trigger AI code review in PR, consumes credits"
+      ]
+    },
+    {
+      "id": 560,
+      "title": "MiniMax Code Daily Check-in for Points",
+      "benefit": "Earn 400 points daily for check-in, with an additional 1,000 points each on day 4 and day 7, totaling 4,000 points for a full week. Points expire 30 days after crediting, usable only within MiniMax Code (excludes H3 and H3 Image generation).",
+      "category": "freetoken",
+      "subcategory": "AI Credits",
+      "tier": "S",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-11T01:02:18.790Z",
+      "eligibility": "Must have a MiniMax Code account, must operate on desktop client.",
+      "regionAvailability": "Available worldwide",
+      "riskNote": "Points expire and become void after 30 days; cannot be used for H3 and H3 Image generation; check-in only available on desktop.",
+      "sourceQuote": "信源：懒猫 AI。在 MiniMax Code 桌面端每天签到领 400 积分，连签第 4 天、第 7 天各领 1,000 积分，满一周共 4,000 积分；积分可累积，入账后 30 天有效，仅限 MiniMax Code 内使用（不含 H3 与 H3 Image 生成）",
+      "sourceTier": "C",
+      "sourceUrl": "https://lanmao.ai/go/minimax-code-daily-checkin-free-points",
+      "status": "进行中",
+      "steps": [
+        "Open MiniMax Code desktop client and log in",
+        "Find daily check-in entry and click to check in",
+        "Check in for 7 consecutive days to automatically accumulate full week reward"
+      ]
+    },
+    {
+      "id": 561,
+      "title": "ZCode Start Plan New User 5-Day Free Trial",
+      "benefit": "New users logging into the ZCode client can claim a 5-day Start Plan trial, receiving 3 million GLM-5.4 tokens and 5 million GLM-5.3-Flash tokens daily (total 8 million tokens).",
+      "category": "freetoken",
+      "subcategory": "AI Credits",
+      "tier": "S",
+      "costType": "qualified",
+      "deadline": null,
+      "discoveredAt": "2026-12-11T01:02:18.790Z",
+      "eligibility": "ZCode new users",
+      "regionAvailability": "Available worldwide",
+      "riskNote": "Trial period is only 5 days; after expiration, a paid subscription is required to continue; daily quotas expire when used up and cannot be rolled over.",
+      "sourceQuote": "信源：懒猫 AI。新用户登录 ZCode 客户端后可领 Start Plan 免费体验：5 天内 GLM-5.4 每天 300 万 tokens、GLM-5.3-Flash 每天 500 万 tokens（官方写作每天共 800 万 tokens）",
+      "sourceTier": "C",
+      "sourceUrl": "https://lanmao.ai/go/zcode-start-plan-free-trial-5-days",
+      "status": "进行中",
+      "steps": [
+        "Download and log into the ZCode client",
+        "Claim the Start Plan free trial within the client",
+        "Use GLM-5.4 (3 million) and GLM-5.3-Flash (5 million) quotas daily within 5 days"
+      ]
+    },
+    {
+      "id": 562,
+      "title": "AI21 Labs New Account $10 Free Credit",
+      "benefit": "Newly registered accounts receive $10 free credit, valid for 3 months.",
+      "category": "freetoken",
+      "subcategory": "AI Credits",
+      "tier": "S",
+      "costType": "qualified",
+      "deadline": null,
+      "discoveredAt": "2026-12-11T01:02:18.791Z",
+      "eligibility": "New accounts only",
+      "regionAvailability": "Requires overseas IP",
+      "riskNote": "Official documentation and pricing page may have inconsistent statements on validity period; refer to what's shown in the account; after credit is used up, binding payment info is required to continue.",
+      "sourceQuote": "信源：free-llm-intel。New accounts are given a $10 credit good for three months on the AI21 platform.",
+      "sourceTier": "A",
+      "sourceUrl": "https://docs.ai21.com/docs/usage-cost",
+      "status": "进行中",
+      "steps": [
+        "Visit AI21 official website to register a new account",
+        "Complete email verification and log in to console",
+        "Credit is automatically credited, can check remaining balance and validity in console"
+      ]
+    },
+    {
+      "id": 563,
+      "title": "Anyscale new account up to $500 credit",
+      "benefit": "New users can get up to $500 credit upon registration, including $100 platform credit.",
+      "category": "cloud",
+      "subcategory": "Cloud & Dev",
+      "tier": "pick",
+      "costType": "qualified",
+      "deadline": null,
+      "discoveredAt": "2026-12-11T01:02:18.791Z",
+      "eligibility": "Newly registered account",
+      "regionAvailability": "Requires overseas IP",
+      "riskNote": "Homepage 'up to $500' differs from platform page '$100'; don't expect $500; actual credit received in account prevails.",
+      "sourceQuote": "信源：free-llm-intel。Get started with up to $500 credit",
+      "sourceTier": "A",
+      "sourceUrl": "https://www.anyscale.com/",
+      "status": "进行中",
+      "steps": [
+        "Visit anyscale.com to register a new account",
+        "Complete account verification and basic setup",
+        "Credit automatically credited to account"
+      ]
+    },
+    {
+      "id": 564,
+      "title": "Epic Games Store Limited-Time Free Claim of 'Skull and Bones Deluxe Edition'",
+      "benefit": "Claim 'Skull and Bones Deluxe Edition' for free for a limited time on the Epic Games Store, deadline December 17th 11:00 AM (ET).",
+      "category": "gaming",
+      "subcategory": "",
+      "tier": "pick",
+      "costType": "free",
+      "deadline": "2026-12-17T16:00:00.000Z",
+      "discoveredAt": "2026-12-11T01:02:18.791Z",
+      "eligibility": "Users with an Epic Games account",
+      "regionAvailability": "Available worldwide",
+      "riskNote": "Regional availability subject to the Epic Store page.",
+      "sourceQuote": "Epic's first holiday mystery game is Skull and Bones Deluxe Edition, free to keep on PC until 11 AM ET (8 AM PT) on Thursday, December 17.",
+      "sourceTier": "B",
+      "sourceUrl": "https://www.appgamer.com/free-epic-games-this-week-free-pc-and-mobile-game",
+      "status": "进行中",
+      "steps": [
+        "Open Epic Games Store or launcher",
+        "Search for 'Skull and Bones' or go to the free games page",
+        "Click 'Get' to add the Deluxe Edition to your library"
+      ]
+    },
+    {
+      "id": 565,
+      "title": "Binance Hold USD1 Share 5 Million USD1 Prize Pool",
+      "benefit": "Hold at least 0.01 USD1 during the event period to share the 5 million USD1 prize pool proportionally based on holdings.",
+      "category": "crypto",
+      "subcategory": "",
+      "tier": "pick",
+      "costType": "qualified",
+      "deadline": "2027-01-01T00:00:00.000Z",
+      "discoveredAt": "2026-12-11T01:02:18.791Z",
+      "eligibility": "Must complete KYC and be an eligible jurisdiction user; hold ≥0.01 USD1 during the event period",
+      "regionAvailability": "Eligible jurisdictions only (KYC required)",
+      "riskNote": "Cryptocurrency price volatility and regional restriction risks; rewards calculated based on holding snapshots and APR formula, not a fixed amount.",
+      "sourceQuote": "eligible users who hold World Liberty Financial USD (USD1) on the platform will share a 5 million USD1 token reward pool during a campaign running from 2026-12-04 00:00 (UTC) to 2027-01-01 00:00 (UTC)",
+      "sourceTier": "A",
+      "sourceUrl": "https://www.binance.com/en/square/post/12-07-2026-binance-to-distribute-5-million-usd1-tokens-to-eligible-holders-396289157583139",
+      "status": "进行中",
+      "steps": [
+        "Ensure Binance account has completed KYC verification",
+        "Hold ≥0.01 USD1 during the event period",
+        "Rewards distributed weekly to spot account based on holding snapshots and APR formula"
+      ]
+    },
+    {
+      "id": 566,
+      "title": "Revolut new user first card spend gets $20 cashback",
+      "benefit": "New users who complete their first card spend can get $20 cashback.",
+      "category": "ucard",
+      "subcategory": "",
+      "tier": "pick",
+      "costType": "qualified",
+      "deadline": "2026-12-31T23:59:59.000Z",
+      "discoveredAt": "2026-12-11T01:02:18.791Z",
+      "eligibility": "New customers, promotion page region (US version page)",
+      "regionAvailability": "US only",
+      "riskNote": "Annual fee/card issuance fee subject to the plan terms selected at account opening; the promotion page does not list them in this excerpt; verify plan fees before opening an account.",
+      "sourceQuote": "Make your first virtual or physical Revolut card payment to receive $20 credited to your Revolut account. Offer available until December 31, 2026.",
+      "sourceTier": "A",
+      "sourceUrl": "https://www.revolut.com/en-US/promo/aff-us-20offer-seperia/",
+      "status": "进行中",
+      "steps": [
+        "Click the referral link to register a Revolut account",
+        "Apply for a physical or virtual card and activate it",
+        "Use that card to complete the first purchase"
+      ]
+    },
+    {
+      "id": 567,
+      "title": "Wise Canada Account Reward up to 250 CAD",
+      "benefit": "Eligible Canada customers up to 250 CAD: direct deposit reward 100 CAD + card spend up to 150 CAD, must enroll in app by December 31, 2026.",
+      "category": "bank",
+      "subcategory": "",
+      "tier": "pick",
+      "costType": "qualified",
+      "deadline": "2026-12-31T23:59:59.000Z",
+      "discoveredAt": "2026-12-11T01:02:18.791Z",
+      "eligibility": "Legal residents of Canada (excluding Quebec), must enroll in Wise app",
+      "regionAvailability": "Canada only (excl. Quebec)",
+      "riskNote": "Limited to Canada residents, China mainland readers typically not eligible; highest card spend tier requires cumulative 8,000 CAD spend.",
+      "sourceQuote": "eligible Canadian Wise customers to earn up to 250 CAD in total cash rewards. You must manually tap 'enroll' for Account Bonus inside the Wise app between September 14, 2026, and December 31, 2026.",
+      "sourceTier": "A",
+      "sourceUrl": "https://wise.com/help/articles/3gFf9bGV4nB00jGItmFJwT/account-bonus-promotion-in-canada",
+      "status": "进行中",
+      "steps": [
+        "Open Wise official description",
+        "Enroll in app",
+        "Complete direct deposit and card spend thresholds within 120 days"
       ]
     }
   ]
