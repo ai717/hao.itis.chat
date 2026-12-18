@@ -84,3 +84,12 @@ img,svg{max-width:100%}
   header.site nav.lang{font-size:14px}
   .toolbar{padding:10px 0 6px}
 }
+
+/* 广告槽（Adsterra）：居中、预留高度防页面跳动 */
+.ad-slot{margin:28px auto 0;text-align:center;max-width:100%}
+.ad-slot .ad-label{font-size:11px;color:var(--dim);letter-spacing:2px;margin-bottom:6px}
+.ad-native{min-height:118px}
+.ad-banner{min-height:68px}
+.ad-rect{min-height:268px}
+.ad-slot iframe{max-width:100%}
+@media (min-width:768px){.ad-banner{min-height:108px}}
