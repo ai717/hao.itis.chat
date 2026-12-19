@@ -1,7 +1,18 @@
 {
   "site": "AI薅羊毛日报",
-  "exportedAt": "2026-12-18T01:55:42.000Z",
+  "exportedAt": "2026-12-19T01:53:52.000Z",
   "issues": [
+    {
+      "dealCount": 9,
+      "error": null,
+      "finishedAt": "2026-12-19T01:03:51.662Z",
+      "id": 51,
+      "kind": "main",
+      "label": "2026-12-19 主刊",
+      "startedAt": "2026-12-19T00:58:26.773Z",
+      "status": "published",
+      "summary": "第51期：懒猫新条+赛博鸡蛋+free-llm-intel限免收窗提醒，免费优先。S级 16 条（AI/软件 10 条 · 海外 1 条 · 免费Token 5 条）；新分类：Crypto 1 条 · U卡 0 条 · 海外银行 1 条 · VPS云服务 2 条。Pi 生成 21 条 / 人工兜底 0 条"
+    },
     {
       "dealCount": 19,
       "error": null,
@@ -16310,6 +16321,213 @@
       "subcategory": "返现活动",
       "tier": "pick",
       "title": "OKX Card EEA 假日额外 2% 返现（12 月 3–26 日 CET）"
+    },
+    {
+      "id": 687,
+      "benefit": "每月 $10 托管 AI（GPT Luna）额度 + 不限量编辑预测，免费一年",
+      "category": "ai",
+      "costType": "qualified",
+      "deadline": null,
+      "discoveredAt": "2026-12-19T01:03:51.602Z",
+      "eligibility": "经认证大学在读学生，年满18岁",
+      "regionAvailability": "全球可用",
+      "riskNote": "托管 AI 额度仅限 GPT Luna；一年后到期",
+      "sourceQuote": "信源：懒猫 AI。The Student plan includes hosted AI access (GPT Luna) with $10/month in credits and unlimited edit predictions, free for one year for verified university students.",
+      "sourceTier": "A",
+      "sourceUrl": "https://lanmao.ai/go/zed-student-plan-free-year",
+      "status": "进行中",
+      "steps": [
+        "打开官方教育页申请",
+        "完成学生身份认证",
+        "激活一年免费 Student 计划"
+      ],
+      "subcategory": "会员试用",
+      "tier": "S",
+      "title": "Zed 学生计划：认证大学生免费一年 Pro"
+    },
+    {
+      "id": 688,
+      "benefit": "每个 JetBrains 账号免费使用 Junie Lite，无需绑卡",
+      "category": "ai",
+      "costType": "free",
+      "deadline": "2026-12-31T15:59:59.000Z",
+      "discoveredAt": "2026-12-19T01:03:51.603Z",
+      "eligibility": "JetBrains 账号用户",
+      "regionAvailability": "全球可用",
+      "riskNote": "活动至2026-12-31；其他模型需另购 credits 或自带 Key",
+      "sourceQuote": "信源：懒猫 AI。Junie Lite is a free model on every JetBrains account, no card needed. Offer is valid until 31 Dec 2026.",
+      "sourceTier": "A",
+      "sourceUrl": "https://lanmao.ai/go/jetbrains-junie-lite-free",
+      "status": "进行中",
+      "steps": [
+        "登录 JetBrains 账号",
+        "在 IDE 的 Air 或 Junie CLI 中选择 Junie Lite",
+        "直接开始任务"
+      ],
+      "subcategory": "AI额度",
+      "tier": "S",
+      "title": "JetBrains Junie Lite 编程 Agent 免费至年底"
+    },
+    {
+      "id": 689,
+      "benefit": "首次开通领资源包，生图3.0/2.0/极速版及风格化等各50次，有效期1年",
+      "category": "ai",
+      "costType": "qualified",
+      "deadline": null,
+      "discoveredAt": "2026-12-19T01:03:51.603Z",
+      "eligibility": "首次开通混元生图服务的腾讯云账号",
+      "regionAvailability": "全球可用",
+      "riskNote": "资源包耗尽/到期默认不自动转后付费；平台功能正迁移 TokenHub",
+      "sourceQuote": "信源：懒猫 AI。首次开通腾讯混元生图服务后，可在混元生图控制台领取免费资源包。免费资源包有效期为1年。混元生图（3.0）50次、（2.0）50次、（极速版）50次。",
+      "sourceTier": "A",
+      "sourceUrl": "https://lanmao.ai/go/tencent-hunyuan-image-free-50-calls",
+      "status": "进行中",
+      "steps": [
+        "开通混元生图服务",
+        "在混元生图控制台领取免费资源包",
+        "1年内调用抵扣"
+      ],
+      "subcategory": "生成额度",
+      "tier": "S",
+      "title": "腾讯混元生图一次性免费资源包：多接口各50次"
+    },
+    {
+      "id": 690,
+      "benefit": "Start free $100，注册奖励额度12个月有效，55+语言",
+      "category": "ai",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-19T01:03:51.603Z",
+      "eligibility": "新注册自助用户",
+      "regionAvailability": "全球可用",
+      "riskNote": "免费层额度用完 API 暂停；模型训练折扣为可选加入",
+      "sourceQuote": "信源：赛博鸡蛋。Self-serve Start free · $100; Sign-up bonus credits last 12 months; 55+ languages for Speech to Text.",
+      "sourceTier": "A",
+      "sourceUrl": "https://www.speechmatics.com/pricing",
+      "status": "进行中",
+      "steps": [
+        "打开定价页 Start free 注册",
+        "创建 API Key",
+        "调用语音转写 API"
+      ],
+      "subcategory": "AI额度",
+      "tier": "S",
+      "title": "Speechmatics 注册送 $100 语音转写额度"
+    },
+    {
+      "id": 691,
+      "benefit": "美区学生一年 Google AI Pro（标价$19.99/月），美国以外一年 AI Plus",
+      "category": "overseas",
+      "costType": "qualified",
+      "deadline": null,
+      "discoveredAt": "2026-12-19T01:03:51.603Z",
+      "eligibility": "符合资格的在读大学生；Pro 仅美国，Plus 为美国以外地区",
+      "regionAvailability": "仅限某国(注明国家)",
+      "riskNote": "地区决定档位；中国大陆不在支持范围的说法需以领取页当日显示为准",
+      "sourceQuote": "For eligible college students in the U.S., we're offering one year of Google AI Pro for free (valued at $19.99/mo). For eligible college students outside the U.S., we're offering one year of Google AI Plus, free of charge.",
+      "sourceTier": "A",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/",
+      "status": "进行中",
+      "steps": [
+        "打开官方学生优惠页 Claim your offer",
+        "完成学生资格验证",
+        "激活12个月免费计划"
+      ],
+      "subcategory": "会员试用",
+      "tier": "S",
+      "title": "Google 大学生免费一年 AI 计划（美区 Pro/其他地区 Plus）"
+    },
+    {
+      "id": 692,
+      "benefit": "Free $0，含免费 GPU、公开项目、5GB 存储、12小时自动关机",
+      "category": "cloud",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-19T01:03:51.603Z",
+      "eligibility": "注册用户",
+      "regionAvailability": "全球可用",
+      "riskNote": "免费档外实例按小时计费，选机型时注意别选付费实例",
+      "sourceQuote": "信源：懒猫 AI。Free FREE GPU $0; Public projects; Auto-shutdown (12 hour limit); 5GB storage; Instances outside of the free-tier are billed per hour.",
+      "sourceTier": "A",
+      "sourceUrl": "https://lanmao.ai/go/paperspace-gradient-free-notebook-gpu",
+      "status": "进行中",
+      "steps": [
+        "注册 Gradient Free 计划",
+        "创建 Notebook",
+        "选择免费实例类型运行"
+      ],
+      "subcategory": "云与开发",
+      "tier": "pick",
+      "title": "Paperspace Gradient 免费计划含免费 GPU"
+    },
+    {
+      "id": 693,
+      "benefit": "App 申请码 CARD26 得 HK$200，3个月刷 HK$4,800 再得 HK$300，网购回赠最高每月 HK$500",
+      "category": "bank",
+      "costType": "qualified",
+      "deadline": "2026-12-31T15:59:59.000Z",
+      "discoveredAt": "2026-12-19T01:03:51.603Z",
+      "eligibility": "香港身份证持有人经 OCBC 香港 App 申请指定信用卡；迎新限过去13个月未持有 OCBC 信用卡者",
+      "regionAvailability": "仅限某国(注明国家)",
+      "riskNote": "仅限香港申请资格，非香港居民大概率不符合；发卡1年内取消且已发回赠收 HK$488 手续费",
+      "sourceQuote": "From 1 July to 31 December 2026, apply through the OCBC Hong Kong mobile app. Enter promo code CARD26. Upon approval and card activation you will get HK$200 cash rebate. Spend HK$4,800 within 3 months to get HK$300 cash rebate.",
+      "sourceTier": "A",
+      "sourceUrl": "https://www.ocbc.com.hk/personal-banking/campaign/sem-promotion",
+      "status": "进行中",
+      "steps": [
+        "下载 OCBC 香港 App",
+        "申请时填优惠码 CARD26",
+        "批核后激活并完成消费门槛"
+      ],
+      "subcategory": "",
+      "tier": "pick",
+      "title": "OCBC 香港信用卡迎新最高 HK$2,000 回赠"
+    },
+    {
+      "id": 694,
+      "benefit": "买币超$50得最高$100返还券，累计交易量超$100双方各得最高$1,000返还券",
+      "category": "crypto",
+      "costType": "qualified",
+      "deadline": null,
+      "discoveredAt": "2026-12-19T01:03:51.603Z",
+      "eligibility": "经 Referral Lite 邀请注册的新用户，需完成 KYC",
+      "regionAvailability": "全球可用",
+      "riskNote": "返还券只能抵现货交易手续费、非现金；发放后7天内兑换、激活后14天有效；交易有本金风险",
+      "sourceQuote": "Once your referred friend completes a crypto purchase exceeding $50, they will be rewarded with up to $100 equivalent in Trading Fee Rebate Vouchers. Cumulative trading volume exceeding $100, both receive up to $1,000 equivalent in Trading Fee Rebate Vouchers.",
+      "sourceTier": "A",
+      "sourceUrl": "https://www.binance.com/en/learn/binance-referral-lite",
+      "status": "进行中",
+      "steps": [
+        "通过好友 Referral Lite 链接注册",
+        "完成身份验证",
+        "完成买币与交易量任务后在 Rewards Hub 领券"
+      ],
+      "subcategory": "",
+      "tier": "pick",
+      "title": "币安 Referral Lite：被邀新用户最高 $1,000 手续费返还券"
+    },
+    {
+      "id": 695,
+      "benefit": "原价 $19.99 的 PlateUp! 限时免费领取入库",
+      "category": "gaming",
+      "costType": "free",
+      "deadline": "2026-12-19T16:00:00.000Z",
+      "discoveredAt": "2026-12-19T01:03:51.603Z",
+      "eligibility": "Epic Games Store 账号",
+      "regionAvailability": "全球可用",
+      "riskNote": "仅24小时窗口，过期换下一款神秘游戏",
+      "sourceQuote": "Today's free game is Plate Up. December 18 — Plate Up. Epic holiday mystery game free for 24 hours.",
+      "sourceTier": "B",
+      "sourceUrl": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+      "status": "名额紧张",
+      "steps": [
+        "打开 Epic Games Store 免费游戏页",
+        "领取 PlateUp! 入库",
+        "12月19日16:00 UTC 前完成"
+      ],
+      "subcategory": "",
+      "tier": "pick",
+      "title": "Epic 假日神秘游戏 PlateUp! 今日24小时免费领"
     }
   ]
 }

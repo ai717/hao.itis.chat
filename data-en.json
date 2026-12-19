@@ -1,7 +1,18 @@
 {
   "site": "AI Deals Daily",
-  "exportedAt": "2026-12-18T01:55:42.000Z",
+  "exportedAt": "2026-12-19T01:53:52.000Z",
   "issues": [
+    {
+      "dealCount": 9,
+      "error": null,
+      "finishedAt": "2026-12-19T01:03:51.662Z",
+      "id": 51,
+      "kind": "main",
+      "label": "2026-12-19 Main Issue",
+      "startedAt": "2026-12-19T00:58:26.773Z",
+      "status": "published",
+      "summary": "Issue 51: Lanmao new items + Cyber Egg + free-llm-intel free window closing reminder, free first. S-tier 16 items (AI/Software 10 · Overseas 1 · Free Tokens 5); New categories: Crypto 1 · U-Card 0 · Overseas Bank 1 · VPS Cloud 2. Pi generated 21 / Manual fallback 0"
+    },
     {
       "dealCount": 19,
       "error": null,
@@ -16312,6 +16323,213 @@
       "subcategory": "Cashback Campaigns",
       "tier": "pick",
       "title": "OKX Card EEA Holiday Extra 2% Cashback (Dec 3–26 CET)"
+    },
+    {
+      "id": 687,
+      "benefit": "$10/month hosted AI (GPT Luna) credits + unlimited edit predictions, free for one year",
+      "category": "ai",
+      "costType": "qualified",
+      "deadline": null,
+      "discoveredAt": "2026-12-19T01:03:51.602Z",
+      "eligibility": "Verified university students, age 18 or older",
+      "regionAvailability": "Available worldwide",
+      "riskNote": "Hosted AI credits limited to GPT Luna; expires after one year",
+      "sourceQuote": "信源：懒猫 AI。The Student plan includes hosted AI access (GPT Luna) with $10/month in credits and unlimited edit predictions, free for one year for verified university students.",
+      "sourceTier": "A",
+      "sourceUrl": "https://lanmao.ai/go/zed-student-plan-free-year",
+      "status": "进行中",
+      "steps": [
+        "Open the official education page to apply",
+        "Complete student identity verification",
+        "Activate the one-year free Student plan"
+      ],
+      "subcategory": "Membership trial",
+      "tier": "S",
+      "title": "Zed Student Plan: Verified university students get Pro free for one year"
+    },
+    {
+      "id": 688,
+      "benefit": "Free Junie Lite for every JetBrains account, no card required",
+      "category": "ai",
+      "costType": "free",
+      "deadline": "2026-12-31T15:59:59.000Z",
+      "discoveredAt": "2026-12-19T01:03:51.603Z",
+      "eligibility": "JetBrains account users",
+      "regionAvailability": "Available worldwide",
+      "riskNote": "Offer valid until 2026-12-31; other models require separate credits purchase or bring your own Key",
+      "sourceQuote": "信源：懒猫 AI。Junie Lite is a free model on every JetBrains account, no card needed. Offer is valid until 31 Dec 2026.",
+      "sourceTier": "A",
+      "sourceUrl": "https://lanmao.ai/go/jetbrains-junie-lite-free",
+      "status": "进行中",
+      "steps": [
+        "Log in to JetBrains account",
+        "Select Junie Lite in IDE's Air or Junie CLI",
+        "Start task directly"
+      ],
+      "subcategory": "AI quota",
+      "tier": "S",
+      "title": "JetBrains Junie Lite coding agent free until year-end"
+    },
+    {
+      "id": 689,
+      "benefit": "Get resource pack on first activation, 50 calls each for Image Gen 3.0/2.0/Turbo and stylized versions, valid for 1 year",
+      "category": "ai",
+      "costType": "qualified",
+      "deadline": null,
+      "discoveredAt": "2026-12-19T01:03:51.603Z",
+      "eligibility": "Tencent Cloud accounts activating Hunyuan Image Generation service for the first time",
+      "regionAvailability": "Available worldwide",
+      "riskNote": "Resource pack does not auto-convert to pay-as-you-go when exhausted/expired; platform features migrating to TokenHub",
+      "sourceQuote": "信源：懒猫 AI。首次开通腾讯混元生图服务后，可在混元生图控制台领取免费资源包。免费资源包有效期为1年。混元生图（3.0）50次、（2.0）50次、（极速版）50次。",
+      "sourceTier": "A",
+      "sourceUrl": "https://lanmao.ai/go/tencent-hunyuan-image-free-50-calls",
+      "status": "进行中",
+      "steps": [
+        "Activate Hunyuan Image Generation service",
+        "Claim free resource pack in Hunyuan Image Generation console",
+        "Call APIs to deduct within 1 year"
+      ],
+      "subcategory": "Generation quota",
+      "tier": "S",
+      "title": "Tencent Hunyuan Image Generation One-time Free Resource Pack: 50 calls each for multiple APIs"
+    },
+    {
+      "id": 690,
+      "benefit": "Start free $100, registration credit valid for 12 months, 55+ languages",
+      "category": "ai",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-19T01:03:51.603Z",
+      "eligibility": "New self-serve registered users",
+      "regionAvailability": "Available worldwide",
+      "riskNote": "Free tier API pauses when credit exhausted; model training discount is opt-in",
+      "sourceQuote": "信源：赛博鸡蛋。Self-serve Start free · $100; Sign-up bonus credits last 12 months; 55+ languages for Speech to Text.",
+      "sourceTier": "A",
+      "sourceUrl": "https://www.speechmatics.com/pricing",
+      "status": "进行中",
+      "steps": [
+        "Open pricing page Start free to register",
+        "Create API Key",
+        "Call speech-to-text API"
+      ],
+      "subcategory": "AI Credit",
+      "tier": "S",
+      "title": "Speechmatics sign up for $100 speech-to-text credit"
+    },
+    {
+      "id": 691,
+      "benefit": "US students get 1 year Google AI Pro (list price $19.99/month), outside US get 1 year AI Plus",
+      "category": "overseas",
+      "costType": "qualified",
+      "deadline": null,
+      "discoveredAt": "2026-12-19T01:03:51.603Z",
+      "eligibility": "Eligible enrolled university students; Pro US only, Plus for regions outside US",
+      "regionAvailability": "Selected countries only (see eligibility)",
+      "riskNote": "Region determines tier; claims that mainland China is not supported should be verified against the claim page on the day",
+      "sourceQuote": "For eligible college students in the U.S., we're offering one year of Google AI Pro for free (valued at $19.99/mo). For eligible college students outside the U.S., we're offering one year of Google AI Plus, free of charge.",
+      "sourceTier": "A",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/",
+      "status": "进行中",
+      "steps": [
+        "Open official student offer page Claim your offer",
+        "Complete student eligibility verification",
+        "Activate 12-month free plan"
+      ],
+      "subcategory": "Membership Trial",
+      "tier": "S",
+      "title": "Google Student Free 1-Year AI Plan (US Pro / Other Regions Plus)"
+    },
+    {
+      "id": 692,
+      "benefit": "Free $0, includes free GPU, public projects, 5GB storage, 12-hour auto-shutdown",
+      "category": "cloud",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-19T01:03:51.603Z",
+      "eligibility": "Registered users",
+      "regionAvailability": "Available worldwide",
+      "riskNote": "Instances outside free tier billed hourly; watch instance selection to avoid paid instances",
+      "sourceQuote": "信源：懒猫 AI。Free FREE GPU $0; Public projects; Auto-shutdown (12 hour limit); 5GB storage; Instances outside of the free-tier are billed per hour.",
+      "sourceTier": "A",
+      "sourceUrl": "https://lanmao.ai/go/paperspace-gradient-free-notebook-gpu",
+      "status": "进行中",
+      "steps": [
+        "Register for Gradient Free plan",
+        "Create Notebook",
+        "Select free instance type to run"
+      ],
+      "subcategory": "Cloud & Development",
+      "tier": "pick",
+      "title": "Paperspace Gradient Free Plan Includes Free GPU"
+    },
+    {
+      "id": 693,
+      "benefit": "Get HK$200 with App referral code CARD26, spend HK$4,800 in 3 months for another HK$300, online shopping cashback up to HK$500 per month",
+      "category": "bank",
+      "costType": "qualified",
+      "deadline": "2026-12-31T15:59:59.000Z",
+      "discoveredAt": "2026-12-19T01:03:51.603Z",
+      "eligibility": "Hong Kong ID holders applying for designated credit cards via OCBC Hong Kong App; welcome offer limited to those who haven't held an OCBC credit card in the past 13 months",
+      "regionAvailability": "Selected countries only (see eligibility)",
+      "riskNote": "Limited to Hong Kong eligibility, non-Hong Kong residents unlikely to qualify; cancellation within 1 year of card issuance with cashback already awarded incurs HK$488 fee",
+      "sourceQuote": "From 1 July to 31 December 2026, apply through the OCBC Hong Kong mobile app. Enter promo code CARD26. Upon approval and card activation you will get HK$200 cash rebate. Spend HK$4,800 within 3 months to get HK$300 cash rebate.",
+      "sourceTier": "A",
+      "sourceUrl": "https://www.ocbc.com.hk/personal-banking/campaign/sem-promotion",
+      "status": "进行中",
+      "steps": [
+        "Download OCBC Hong Kong App",
+        "Enter promo code CARD26 when applying",
+        "Activate after approval and meet spending threshold"
+      ],
+      "subcategory": "",
+      "tier": "pick",
+      "title": "OCBC Hong Kong Credit Card Welcome Offer Up to HK$2,000 Cashback"
+    },
+    {
+      "id": 694,
+      "benefit": "Buy crypto over $50 to get up to $100 rebate voucher; cumulative trading volume over $100 gives both parties up to $1,000 rebate vouchers each",
+      "category": "crypto",
+      "costType": "qualified",
+      "deadline": null,
+      "discoveredAt": "2026-12-19T01:03:51.603Z",
+      "eligibility": "New users registered via Referral Lite invitation, must complete KYC",
+      "regionAvailability": "Available worldwide",
+      "riskNote": "Rebate vouchers can only offset spot trading fees, not cash; must be redeemed within 7 days of issuance, valid for 14 days after activation; trading carries principal risk",
+      "sourceQuote": "Once your referred friend completes a crypto purchase exceeding $50, they will be rewarded with up to $100 equivalent in Trading Fee Rebate Vouchers. Cumulative trading volume exceeding $100, both receive up to $1,000 equivalent in Trading Fee Rebate Vouchers.",
+      "sourceTier": "A",
+      "sourceUrl": "https://www.binance.com/en/learn/binance-referral-lite",
+      "status": "进行中",
+      "steps": [
+        "Register via friend's Referral Lite link",
+        "Complete identity verification",
+        "Complete buy crypto and trading volume tasks, then claim vouchers in Rewards Hub"
+      ],
+      "subcategory": "",
+      "tier": "pick",
+      "title": "Binance Referral Lite: Invited new users get up to $1,000 fee rebate vouchers"
+    },
+    {
+      "id": 695,
+      "benefit": "PlateUp! originally $19.99 free for a limited time, add to library",
+      "category": "gaming",
+      "costType": "free",
+      "deadline": "2026-12-19T16:00:00.000Z",
+      "discoveredAt": "2026-12-19T01:03:51.603Z",
+      "eligibility": "Epic Games Store account",
+      "regionAvailability": "Available worldwide",
+      "riskNote": "Only 24-hour window, expires and switches to next mystery game",
+      "sourceQuote": "Today's free game is Plate Up. December 18 — Plate Up. Epic holiday mystery game free for 24 hours.",
+      "sourceTier": "B",
+      "sourceUrl": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+      "status": "名额紧张",
+      "steps": [
+        "Open Epic Games Store free games page",
+        "Claim PlateUp! to library",
+        "Complete before Dec 19 16:00 UTC"
+      ],
+      "subcategory": "",
+      "tier": "pick",
+      "title": "Epic Holiday Mystery Game PlateUp! Free for 24 Hours Today"
     }
   ]
 }
