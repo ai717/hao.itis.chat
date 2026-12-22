@@ -1,7 +1,18 @@
 {
   "site": "AI Deals Daily",
-  "exportedAt": "2026-12-21T02:07:38.000Z",
+  "exportedAt": "2026-12-22T01:52:56.000Z",
   "issues": [
+    {
+      "dealCount": 3,
+      "error": null,
+      "finishedAt": "2026-12-22T01:37:37.261Z",
+      "id": 54,
+      "kind": "main",
+      "label": "2026-12-22 Main Issue",
+      "startedAt": "2026-12-22T00:58:26.530Z",
+      "status": "published",
+      "summary": "Issue 54 S-grade 22 items (AI/Software 8 items · Overseas 3 items · Free Token 11 items); New categories: Crypto 1 item · U-Card 0 items · Overseas Bank 1 item · VPS Cloud Service 3 items. Pi generated 27 items / Human fallback 0 items"
+    },
     {
       "dealCount": 21,
       "error": null,
@@ -17351,6 +17362,72 @@
         "Find the \"Graveyard Keeper\" free claim page and click to claim",
         "Confirm order to complete claiming; game joins inventory and is kept permanently"
       ]
+    },
+    {
+      "id": 731,
+      "benefit": "12 months free including 33 million characters",
+      "category": "ai",
+      "costType": "qualified",
+      "deadline": null,
+      "discoveredAt": "2026-12-22T01:37:37.231Z",
+      "eligibility": "Apply with business email for teams under 25 people",
+      "regionAvailability": "Requires overseas IP",
+      "riskNote": "Reverts to free tier upon expiry",
+      "sourceQuote": "信源：懒猫 AI。12 个月内免费用，含 3300 万字符",
+      "sourceTier": "C",
+      "sourceUrl": "https://lanmao.ai/zh/o/elevenlabs-startup-grants-33m-chars-12-months/",
+      "status": "进行中",
+      "steps": [
+        "Fill out application form",
+        "Activate after approval"
+      ],
+      "subcategory": "Generation Credits",
+      "tier": "S",
+      "title": "ElevenLabs Startup Grant"
+    },
+    {
+      "id": 732,
+      "benefit": "Usage counted at half until 2027-01-03, another reset",
+      "category": "ai",
+      "costType": "qualified",
+      "deadline": "2027-01-04T00:00:00.000Z",
+      "discoveredAt": "2026-12-22T01:37:37.231Z",
+      "eligibility": "Paid plan and account created before 12-21",
+      "regionAvailability": "Requires overseas payment method",
+      "riskNote": "Reset must be used before 12-24",
+      "sourceQuote": "your usage goes twice as far on Pro, Max, Ultra, Team",
+      "sourceTier": "A",
+      "sourceUrl": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+      "status": "进行中",
+      "steps": [
+        "Confirm paid plan",
+        "Use reset in Settings Usage"
+      ],
+      "subcategory": "Membership Trials",
+      "tier": "S",
+      "title": "Claude Holiday Usage 2x"
+    },
+    {
+      "id": 733,
+      "benefit": "New user tasks up to 200 USD equivalent voucher",
+      "category": "crypto",
+      "costType": "qualified",
+      "deadline": "2027-01-15T23:59:00.000Z",
+      "discoveredAt": "2026-12-22T01:37:37.231Z",
+      "eligibility": "New registration with KYC during event period, non-referral link",
+      "regionAvailability": "Requires overseas IP",
+      "riskNote": "High tier requires large volume trading, voucher expires in 14 days",
+      "sourceQuote": "maximum of up to 200 USD equivalent in token vouchers",
+      "sourceTier": "A",
+      "sourceUrl": "https://www.binance.com/en/support/announcement/detail/4532679bfc30412285a2812d0d151895",
+      "status": "进行中",
+      "steps": [
+        "Register via non-referral link",
+        "Complete KYC and tasks to claim voucher"
+      ],
+      "subcategory": "",
+      "tier": "pick",
+      "title": "Binance New Year Up to 200 USDC Voucher"
     }
   ]
 }

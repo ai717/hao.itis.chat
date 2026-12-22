@@ -1,7 +1,18 @@
 {
   "site": "AI薅羊毛日报",
-  "exportedAt": "2026-12-21T02:07:38.000Z",
+  "exportedAt": "2026-12-22T01:52:56.000Z",
   "issues": [
+    {
+      "dealCount": 3,
+      "error": null,
+      "finishedAt": "2026-12-22T01:37:37.261Z",
+      "id": 54,
+      "kind": "main",
+      "label": "2026-12-22 主刊",
+      "startedAt": "2026-12-22T00:58:26.530Z",
+      "status": "published",
+      "summary": "第54期 S级 22 条（AI/软件 8 条 · 海外 3 条 · 免费Token 11 条）；新分类：Crypto 1 条 · U卡 0 条 · 海外银行 1 条 · VPS云服务 3 条。Pi 生成 27 条 / 人工兜底 0 条"
+    },
     {
       "dealCount": 21,
       "error": null,
@@ -17349,6 +17360,72 @@
         "找到《Graveyard Keeper》免费领取页面并点击领取",
         "确认订单完成领取，游戏加入库存后永久保留"
       ]
+    },
+    {
+      "id": 731,
+      "benefit": "12个月免费含3300万字符",
+      "category": "ai",
+      "costType": "qualified",
+      "deadline": null,
+      "discoveredAt": "2026-12-22T01:37:37.231Z",
+      "eligibility": "少于25人商务邮箱申请",
+      "regionAvailability": "需海外IP",
+      "riskNote": "到期转回免费档",
+      "sourceQuote": "信源：懒猫 AI。12 个月内免费用，含 3300 万字符",
+      "sourceTier": "C",
+      "sourceUrl": "https://lanmao.ai/zh/o/elevenlabs-startup-grants-33m-chars-12-months/",
+      "status": "进行中",
+      "steps": [
+        "填申请表",
+        "审核通过激活"
+      ],
+      "subcategory": "生成额度",
+      "tier": "S",
+      "title": "ElevenLabs创业资助"
+    },
+    {
+      "id": 732,
+      "benefit": "用量半计至2027-01-03另一次重置",
+      "category": "ai",
+      "costType": "qualified",
+      "deadline": "2027-01-04T00:00:00.000Z",
+      "discoveredAt": "2026-12-22T01:37:37.231Z",
+      "eligibility": "付费套餐且12-21前建号",
+      "regionAvailability": "需海外支付方式",
+      "riskNote": "重置须12-24前用",
+      "sourceQuote": "your usage goes twice as far on Pro, Max, Ultra, Team",
+      "sourceTier": "A",
+      "sourceUrl": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+      "status": "进行中",
+      "steps": [
+        "确认付费套餐",
+        "Settings Usage用重置"
+      ],
+      "subcategory": "会员试用",
+      "tier": "S",
+      "title": "Claude假期用量2倍"
+    },
+    {
+      "id": 733,
+      "benefit": "新用户任务最高200 USD等值券",
+      "category": "crypto",
+      "costType": "qualified",
+      "deadline": "2027-01-15T23:59:00.000Z",
+      "discoveredAt": "2026-12-22T01:37:37.231Z",
+      "eligibility": "活动期新注册KYC非推荐链接",
+      "regionAvailability": "需海外IP",
+      "riskNote": "高档需大额交易券14天过期",
+      "sourceQuote": "maximum of up to 200 USD equivalent in token vouchers",
+      "sourceTier": "A",
+      "sourceUrl": "https://www.binance.com/en/support/announcement/detail/4532679bfc30412285a2812d0d151895",
+      "status": "进行中",
+      "steps": [
+        "非推荐链接注册",
+        "KYC做任务领券"
+      ],
+      "subcategory": "",
+      "tier": "pick",
+      "title": "Binance新年最高200 USDC券"
     }
   ]
 }
