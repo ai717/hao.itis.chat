@@ -1,7 +1,18 @@
 {
   "site": "AI薅羊毛日报",
-  "exportedAt": "2026-12-27T01:59:03.000Z",
+  "exportedAt": "2026-12-28T02:01:23.000Z",
   "issues": [
+    {
+      "dealCount": 7,
+      "error": null,
+      "finishedAt": "2026-12-28T01:04:33.481Z",
+      "id": 60,
+      "kind": "main",
+      "label": "2026-12-28 主刊",
+      "startedAt": "2026-12-28T00:58:30.662Z",
+      "status": "published",
+      "summary": "第60期：年末限时额度集中（Zapier/Lovable/Replit/Devin/Render）+懒猫新入免费档。S级 16 条（AI/软件 9 条 · 海外 1 条 · 免费Token 6 条）；新分类：Crypto 1 条 · U卡 0 条 · 海外银行 0 条 · VPS云服务 3 条。Pi 生成 20 条 / 人工兜底 0 条"
+    },
     {
       "dealCount": 16,
       "error": null,
@@ -19180,6 +19191,167 @@
       "subcategory": "免费沙箱",
       "tier": "pick",
       "title": "Tensorlake Free永久免费沙箱"
+    },
+    {
+      "id": 808,
+      "benefit": "免费版每位编辑每月含 500 AI credits",
+      "category": "ai",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-28T01:04:33.366Z",
+      "eligibility": "Airtable Free 工作区编辑者",
+      "regionAvailability": "全球可用",
+      "riskNote": "额度按月计，规则以官方为准",
+      "sourceQuote": "信源：懒猫 AI。500 AI credits per editor each month",
+      "sourceTier": "C",
+      "sourceUrl": "https://lanmao.ai/go/airtable-free-500-ai-credits-monthly",
+      "status": "进行中",
+      "steps": [
+        "注册/登录 Airtable",
+        "使用 Free 工作区",
+        "在内置 AI 功能中消耗 credits"
+      ],
+      "subcategory": "AI额度",
+      "tier": "S",
+      "title": "Airtable Free 每位编辑每月 500 AI credits"
+    },
+    {
+      "id": 809,
+      "benefit": "免费版每月 250 pooled AI credits，最多 5 用户",
+      "category": "ai",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-28T01:04:33.366Z",
+      "eligibility": "Retool Free 组织",
+      "regionAvailability": "全球可用",
+      "riskNote": "credits 组织共享",
+      "sourceQuote": "信源：懒猫 AI。Up to 5 users; 250 pooled AI credits per month",
+      "sourceTier": "C",
+      "sourceUrl": "https://lanmao.ai/go/retool-free-250-ai-credits-monthly",
+      "status": "进行中",
+      "steps": [
+        "注册 Retool",
+        "选择 Free",
+        "用 AI 建应用/AI Actions"
+      ],
+      "subcategory": "云与开发",
+      "tier": "S",
+      "title": "Retool Free 每月 250 AI credits"
+    },
+    {
+      "id": 810,
+      "benefit": "免费版 25 分钟 AI 对话视频 + 5 分钟视频生成，无需预付",
+      "category": "ai",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-28T01:04:33.366Z",
+      "eligibility": "Tavus Developer Basic 账号",
+      "regionAvailability": "全球可用",
+      "riskNote": "官方现行额度为 25 分钟（懒猫条目原记 20 分钟，以官方为准）",
+      "sourceQuote": "信源：懒猫 AI。Basic Free No upfront payment - 25 minutes of AI conversational video - 5 minutes of AI Video Generation",
+      "sourceTier": "C",
+      "sourceUrl": "https://lanmao.ai/go/tavus-free-20-min-conversational-video-monthly",
+      "status": "进行中",
+      "steps": [
+        "注册 Developer 账号",
+        "选 Basic Free",
+        "使用对话视频额度"
+      ],
+      "subcategory": "生成额度",
+      "tier": "S",
+      "title": "Tavus Basic 免费对话视频额度"
+    },
+    {
+      "id": 811,
+      "benefit": "有 API Key 的组织每月 100,000 次免费请求，官方标称价值 $400",
+      "category": "ai",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-28T01:04:33.366Z",
+      "eligibility": "Keenable 组织账号",
+      "regionAvailability": "全球可用",
+      "riskNote": "一次性/隐私邮箱注册起始仅 1,000 次/月，保存卡后才满额",
+      "sourceQuote": "信源：赛博鸡蛋。With an API key, your organization gets 100,000 free requests a month, worth $400",
+      "sourceTier": "C",
+      "sourceUrl": "https://docs.keenable.ai/pricing",
+      "status": "进行中",
+      "steps": [
+        "注册组织账号",
+        "创建 API Key",
+        "接 Search/Fetch/MCP"
+      ],
+      "subcategory": "云与开发",
+      "tier": "S",
+      "title": "Keenable 搜索 API 每月 10万次免费请求"
+    },
+    {
+      "id": 812,
+      "benefit": "免费版 0 元领 1,000 Credit，新客限 1 次，官方估算约 2,000 次对话",
+      "category": "freetoken",
+      "costType": "qualified",
+      "deadline": null,
+      "discoveredAt": "2026-12-28T01:04:33.366Z",
+      "eligibility": "蚂蚁数科大模型服务平台新客",
+      "regionAvailability": "全球可用",
+      "riskNote": "对话次数为官方估算，实际按模型消耗",
+      "sourceQuote": "信源：懒猫 AI。蚂蚁数科大模型服务平台 Token Plan 免费版 0 元领取 1,000 Credit，新客限 1 次（官方页估算约 2,000 次对话）",
+      "sourceTier": "C",
+      "sourceUrl": "https://lanmao.ai/go/antdigital-token-plan-free-1000-credit",
+      "status": "进行中",
+      "steps": [
+        "注册登录平台",
+        "进 Token Plan 套餐页",
+        "领 ¥0 免费版并用专属 Key"
+      ],
+      "subcategory": "AI额度",
+      "tier": "S",
+      "title": "蚂蚁数科 Token Plan 新客 1,000 Credit"
+    },
+    {
+      "id": 813,
+      "benefit": "AI Pro/Ultra 个人账号最多 10 个免费在线应用，免绑卡",
+      "category": "cloud",
+      "costType": "qualified",
+      "deadline": null,
+      "discoveredAt": "2026-12-28T01:04:33.366Z",
+      "eligibility": "Google AI Pro/Ultra 个人账号且符合 Starter Tier",
+      "regionAvailability": "全球可用",
+      "riskNote": "10 个上限与 AI Studio 等工具共享；有过付费 Cloud Billing 可能不合格",
+      "sourceQuote": "信源：赛博鸡蛋。up to 10 no-cost live apps and no credit card required for eligible personal accounts on Google AI Pro or Google AI Ultra",
+      "sourceTier": "C",
+      "sourceUrl": "https://antigravity.google/docs/apps/",
+      "status": "进行中",
+      "steps": [
+        "开 Remote Agents 会话",
+        "让 Agent 构建并部署应用",
+        "连接 Google Cloud 并确认项目"
+      ],
+      "subcategory": "",
+      "tier": "pick",
+      "title": "Antigravity Apps 免费托管最多 10 个应用"
+    },
+    {
+      "id": 814,
+      "benefit": "免费 Sandbox 每月最高 $20 资源，2 服务+2 任务+1 数据库常驻",
+      "category": "cloud",
+      "costType": "card",
+      "deadline": null,
+      "discoveredAt": "2026-12-28T01:04:33.366Z",
+      "eligibility": "Northflank Sandbox 用户，须绑有效支付方式",
+      "regionAvailability": "全球可用",
+      "riskNote": "须绑卡防滥用，超出免费额度按量计费，留意用量；无自动续费订阅、超额即扣绑卡",
+      "sourceQuote": "信源：赛博鸡蛋。A valid payment method is required...2 services, 2 jobs, and 1 database...Up to $20/mo of resources on Northflank Cloud...Always on, no sleeping",
+      "sourceTier": "C",
+      "sourceUrl": "https://northflank.com/pricing",
+      "status": "进行中",
+      "steps": [
+        "注册 Sandbox",
+        "绑定支付方式验证",
+        "部署服务/数据库"
+      ],
+      "subcategory": "",
+      "tier": "pick",
+      "title": "Northflank Sandbox 每月 $20 资源"
     }
   ]
 }
