@@ -1,7 +1,18 @@
 {
   "site": "AI薅羊毛日报",
-  "exportedAt": "2026-12-28T02:01:23.000Z",
+  "exportedAt": "2026-12-29T02:07:10.000Z",
   "issues": [
+    {
+      "dealCount": 11,
+      "error": null,
+      "finishedAt": "2026-12-29T01:03:48.895Z",
+      "id": 61,
+      "kind": "main",
+      "label": "2026-12-29 主刊",
+      "startedAt": "2026-12-29T00:58:26.588Z",
+      "status": "published",
+      "summary": "年末额度集中到期：七牛/讯飞/Gemini学生12月31日截止，Devin与Render假期额度跨年可领。S级 18 条（AI/软件 8 条 · 海外 2 条 · 免费Token 8 条）；新分类：Crypto 1 条 · U卡 0 条 · 海外银行 1 条 · VPS云服务 2 条。Pi 生成 23 条 / 人工兜底 0 条"
+    },
     {
       "dealCount": 7,
       "error": null,
@@ -19352,6 +19363,248 @@
       "subcategory": "",
       "tier": "pick",
       "title": "Northflank Sandbox 每月 $20 资源"
+    },
+    {
+      "id": 815,
+      "benefit": "ADC第106届AI Filmmaking-CapCut AI类别免费参赛，申请送30,000 CapCut AI积分",
+      "category": "ai",
+      "costType": "qualified",
+      "deadline": "2027-02-21T04:59:59.000Z",
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "18岁以上创作者，每人/公司最多3件作品",
+      "regionAvailability": "全球可用",
+      "riskNote": "积分申请截止2027-02-20，最终交稿2027-03-05；作品至少1分钟且60%以上在CapCut Video Studio完成",
+      "sourceQuote": "信源：赛博鸡蛋。Entry is completely free, and entrants can apply for 30,000 free CapCut AI credits to produce their short film in CapCut Video Studio. Credit applications must be submitted by Saturday, February 20, 2027 (GMT-5).",
+      "sourceTier": "C",
+      "sourceUrl": "https://www.aipromonow.com/en/promos/capcut-ai-adc-106th-30000-free-credits",
+      "status": "进行中",
+      "steps": [
+        "注册CapCut Video Studio与ADC参赛账号",
+        "在AIF-101类别建草稿后提交积分申请表"
+      ],
+      "subcategory": "生成额度",
+      "tier": "S",
+      "title": "CapCut AI免费参赛申请送30,000积分"
+    },
+    {
+      "id": 816,
+      "benefit": "全量用户限时免费，每日登录赠送1,000积分",
+      "category": "ai",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "百度搭子全量用户含免费版",
+      "regionAvailability": "全球可用",
+      "riskNote": "限时免费，截止未公布，以官方页面为准",
+      "sourceQuote": "信源：懒猫 AI。百度搭子 DuMate 当前对全量用户（含免费版）限时免费，每日登录赠送 1,000 积分，对话消耗时优先扣减赠送积分",
+      "sourceTier": "C",
+      "sourceUrl": "https://lanmao.ai/go/baidu-dumate-free-daily-1000-points",
+      "status": "进行中",
+      "steps": [
+        "登录百度搭子DuMate",
+        "每日登录领取1,000积分"
+      ],
+      "subcategory": "AI额度",
+      "tier": "S",
+      "title": "百度搭子DuMate每日登录送1,000积分"
+    },
+    {
+      "id": 817,
+      "benefit": "美国高校学生免费1年Google AI Pro，140+市场学生免费1年AI Plus",
+      "category": "overseas",
+      "costType": "card",
+      "deadline": "2026-12-31T15:59:59.000Z",
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "18岁以上在读高校学生，SheerID验证，个人Google账号；香港/澳门排除",
+      "regionAvailability": "仅限某国(注明国家)",
+      "riskNote": "需绑付款方式，免费年到期自动续费（美区Pro $19.99/月），请在到期前取消；香港澳门不在名单",
+      "sourceQuote": "US college students get Google AI Pro free for 12 months if they claim by December 31, 2026, then it costs $19.99 a month.",
+      "sourceTier": "C",
+      "sourceUrl": "https://startupcredits.fyi/blog/gemini-for-students/",
+      "status": "进行中",
+      "steps": [
+        "打开one.google.com/ai-student",
+        "SheerID验证学生身份并添加付款方式订阅"
+      ],
+      "subcategory": "会员试用",
+      "tier": "S",
+      "title": "Google Gemini学生免费1年（12月31日截止领取）"
+    },
+    {
+      "id": 818,
+      "benefit": "新账号40免费Credits免绑卡，约可生成40张图片",
+      "category": "overseas",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "OpenArt新账号",
+      "regionAvailability": "需海外IP",
+      "riskNote": "一次性额度不每日刷新，视频生成需付费套餐",
+      "sourceQuote": "As of December 29, 2026, you get 40 free OpenArt credits by opening a new account, with no credit card",
+      "sourceTier": "C",
+      "sourceUrl": "https://aliteq.com/openart-free-credits?v=dec29",
+      "status": "进行中",
+      "steps": [
+        "注册OpenArt新账号",
+        "使用40免费Credits生成图片"
+      ],
+      "subcategory": "生成额度",
+      "tier": "S",
+      "title": "OpenArt新账号送40免费Credits免绑卡"
+    },
+    {
+      "id": 819,
+      "benefit": "完成实名认证每日免费1亿Token，1M上下文，免绑卡",
+      "category": "freetoken",
+      "costType": "qualified",
+      "deadline": "2026-12-31T15:59:59.000Z",
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "七牛云账号完成实名认证",
+      "regionAvailability": "全球可用",
+      "riskNote": "每日0点重置不结转，用尽直接拒绝不自动扣费；12月31日23:59到期停调，别为升10亿档专门充值",
+      "sourceQuote": "完成实名认证，每日免费 1 亿 Token；活动期 2026 年 10 月 24 日至 12 月 31 日 23:59",
+      "sourceTier": "B",
+      "sourceUrl": "https://blog.8ooc.cn/posts/qiniu-conatus-free-100m-tokens/",
+      "status": "进行中",
+      "steps": [
+        "七牛云账号实名认证后开通Conatus免费额度",
+        "创建API Key调用qiniu/conatus-free"
+      ],
+      "subcategory": "AI额度",
+      "tier": "S",
+      "title": "七牛云Conatus实名每日免费1亿Token至12月31日"
+    },
+    {
+      "id": 820,
+      "benefit": "免费档每周约1,000万DeepSeek V4.1 Flash Token，无需绑卡GitHub登录",
+      "category": "freetoken",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "GitHub账号登录",
+      "regionAvailability": "需海外IP",
+      "riskNote": "按缓存命中折算约数，波动性活动以官方为准",
+      "sourceQuote": "信源：懒猫 AI。免费档每周约 1000 万 DeepSeek V4.1 Flash Token（按 95.5% 缓存命中折算），无需绑卡，用 GitHub 登录",
+      "sourceTier": "C",
+      "sourceUrl": "https://lanmao.ai/go/dl-new-free-deepseek-10m-tokens-weekly",
+      "status": "进行中",
+      "steps": [
+        "用GitHub登录dl.new",
+        "每周使用免费Token额度，北京时间周一08:00重置"
+      ],
+      "subcategory": "AI额度",
+      "tier": "S",
+      "title": "dl.new免费档每周约1,000万DeepSeek Token"
+    },
+    {
+      "id": 821,
+      "benefit": "新用户注册领30积分，30天有效，可用于API调用",
+      "category": "freetoken",
+      "costType": "qualified",
+      "deadline": null,
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "MOSS开放平台新用户",
+      "regionAvailability": "全球可用",
+      "riskNote": "到账后30天内有效",
+      "sourceQuote": "信源：懒猫 AI。MOSS 开放平台新用户注册即可领取 30 积分，到账后 30 天内有效，可用于 API 调用",
+      "sourceTier": "C",
+      "sourceUrl": "https://lanmao.ai/go/moss-open-platform-newuser-30-points",
+      "status": "进行中",
+      "steps": [
+        "注册MOSS开放平台",
+        "领取30积分用于API调用"
+      ],
+      "subcategory": "AI额度",
+      "tier": "S",
+      "title": "MOSS开放平台新用户注册送30积分"
+    },
+    {
+      "id": 822,
+      "benefit": "实名认证领10亿Spark-X2.6 Tokens，年终活动至12月31日",
+      "category": "freetoken",
+      "costType": "qualified",
+      "deadline": "2026-12-31T15:59:59.000Z",
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "讯飞开放平台个人实名认证",
+      "regionAvailability": "全球可用",
+      "riskNote": "领取弹窗可能默认勾选额度用尽自动按量计费，务必手动取消；仅限Spark-X2.6",
+      "sourceQuote": "信源：free-llm-intel。讯飞开放平台年终页注册即享「星火 X2.6 10 亿 Tokens」，活动时间 2026-11-17 至 2026-12-31 23:59，要求完成个人实名认证",
+      "sourceTier": "B",
+      "sourceUrl": "https://shop.coolhs.com/blog/china-cloud-api-free-tokens-mega-roundup",
+      "status": "进行中",
+      "steps": [
+        "讯飞开放平台注册并实名",
+        "在年终活动页领取10亿Tokens并在星辰MaaS控制台创建应用调用"
+      ],
+      "subcategory": "AI额度",
+      "tier": "S",
+      "title": "讯飞星辰实名领10亿Spark-X2.6 Tokens至12月31日"
+    },
+    {
+      "id": 823,
+      "benefit": "每日100次免费API调用，可体验模型广场精选模型",
+      "category": "freetoken",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "Gitee账号",
+      "regionAvailability": "全球可用",
+      "riskNote": "每日次数上限以平台为准",
+      "sourceQuote": "信源：懒猫 AI。每日 100 次免费 API 调用，可体验模型广场中的精选模型",
+      "sourceTier": "C",
+      "sourceUrl": "https://lanmao.ai/go/gitee-ai",
+      "status": "进行中",
+      "steps": [
+        "注册Gitee AI模力方舟",
+        "每日使用100次免费API调用"
+      ],
+      "subcategory": "AI额度",
+      "tier": "S",
+      "title": "Gitee AI模力方舟每日100次免费API调用"
+    },
+    {
+      "id": 824,
+      "benefit": "首开支票账户得$300，同期首开储蓄再得$100，合计最高$400",
+      "category": "bank",
+      "costType": "qualified",
+      "deadline": "2027-01-01T04:59:59.000Z",
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "美国客户，近6个月未持有Citizens个人支票/储蓄账户",
+      "regionAvailability": "仅限某国(美国)",
+      "riskNote": "仅限美国开户资格（需美国身份/税号等），国内读者多数不符合；账户须保持有余额并活跃至发奖日",
+      "sourceQuote": "To earn a $300 Checking bonus, open your first personal checking account between 11/30/26 and 12/31/26 and have at least one single direct deposit of $500 or more",
+      "sourceTier": "A",
+      "sourceUrl": "https://www.citizensbank.com/promo/checking/gpb-2026-q4.aspx",
+      "status": "进行中",
+      "steps": [
+        "12月31日前在线首开支票账户",
+        "60天内单笔直接存款$500以上；同日首开储蓄并连续3个月每月存$350以上"
+      ],
+      "subcategory": "",
+      "tier": "pick",
+      "title": "Citizens Bank开户最高400美元奖励"
+    },
+    {
+      "id": 825,
+      "benefit": "新客户$300云额度90天，另有Always Free e2-micro虚拟机",
+      "category": "cloud",
+      "costType": "card",
+      "deadline": null,
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "Google Cloud新客户",
+      "regionAvailability": "需海外支付方式",
+      "riskNote": "需绑卡，超额使用会产生费用，以官方试用条款为准",
+      "sourceQuote": "Google Cloud | $300 credit, plus an always-free e2-micro VM | 90 days for the credit | Yes",
+      "sourceTier": "C",
+      "sourceUrl": "https://easyhosting.app/articles/free-vps-credits-and-trials/",
+      "status": "进行中",
+      "steps": [
+        "注册Google Cloud免费试用",
+        "90天内使用$300额度"
+      ],
+      "subcategory": "",
+      "tier": "pick",
+      "title": "Google Cloud新用户300美元额度90天"
     }
   ]
 }

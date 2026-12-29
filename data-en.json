@@ -1,7 +1,18 @@
 {
   "site": "AI Deals Daily",
-  "exportedAt": "2026-12-28T02:01:23.000Z",
+  "exportedAt": "2026-12-29T02:07:10.000Z",
   "issues": [
+    {
+      "dealCount": 11,
+      "error": null,
+      "finishedAt": "2026-12-29T01:03:48.895Z",
+      "id": 61,
+      "kind": "main",
+      "label": "2026-12-29 Main Issue",
+      "startedAt": "2026-12-29T00:58:26.588Z",
+      "status": "published",
+      "summary": "Year-end quotas expiring in bulk: Qiniu/Xunfei/Gemini Student deadline December 31, Devin and Render holiday quotas claimable across the new year. S-tier 18 (AI/Software 8 · Overseas 2 · Free Tokens 8); New categories: Crypto 1 · U Cards 0 · Overseas Banks 1 · VPS Cloud Services 2. Pi generated 23 / Manual fallback 0"
+    },
     {
       "dealCount": 7,
       "error": null,
@@ -19354,6 +19365,248 @@
       "subcategory": "",
       "tier": "pick",
       "title": "Northflank Sandbox Monthly $20 Resources"
+    },
+    {
+      "id": 815,
+      "benefit": "Free entry to ADC 106th AI Filmmaking-CapCut AI category; apply to receive 30,000 CapCut AI credits",
+      "category": "ai",
+      "costType": "qualified",
+      "deadline": "2027-02-21T04:59:59.000Z",
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "Creators aged 18 and up; max 3 entries per person/company",
+      "regionAvailability": "Available worldwide",
+      "riskNote": "Credits application deadline 2027-02-20; final submission 2027-03-05. Works at least 1 minute long, 60% or more completed in CapCut Video Studio",
+      "sourceQuote": "信源：赛博鸡蛋。Entry is completely free, and entrants can apply for 30,000 free CapCut AI credits to produce their short film in CapCut Video Studio. Credit applications must be submitted by Saturday, February 20, 2027 (GMT-5).",
+      "sourceTier": "C",
+      "sourceUrl": "https://www.aipromonow.com/en/promos/capcut-ai-adc-106th-30000-free-credits",
+      "status": "进行中",
+      "steps": [
+        "Register CapCut Video Studio and ADC competition account",
+        "Create a draft in the AIF-101 category, then submit the credits application form"
+      ],
+      "subcategory": "Generation credits",
+      "tier": "S",
+      "title": "CapCut AI Free Contest Application: Get 30,000 Credits"
+    },
+    {
+      "id": 816,
+      "benefit": "Free for all users for a limited time, 1,000 points granted daily on login",
+      "category": "ai",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "All Baidu DuMate users including free tier",
+      "regionAvailability": "Available worldwide",
+      "riskNote": "Limited-time free offer, end date not yet announced, subject to the official page",
+      "sourceQuote": "信源：懒猫 AI。百度搭子 DuMate 当前对全量用户（含免费版）限时免费，每日登录赠送 1,000 积分，对话消耗时优先扣减赠送积分",
+      "sourceTier": "C",
+      "sourceUrl": "https://lanmao.ai/go/baidu-dumate-free-daily-1000-points",
+      "status": "进行中",
+      "steps": [
+        "Log in to Baidu DuMate",
+        "Claim 1,000 points on daily login"
+      ],
+      "subcategory": "AI credits",
+      "tier": "S",
+      "title": "Baidu DuMate daily login rewards 1,000 points"
+    },
+    {
+      "id": 817,
+      "benefit": "US college students get Google AI Pro free for 1 year; students in 140+ markets get AI Plus free for 1 year",
+      "category": "overseas",
+      "costType": "card",
+      "deadline": "2026-12-31T15:59:59.000Z",
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "Current college students aged 18+, SheerID verification, personal Google account; Hong Kong and Macau excluded",
+      "regionAvailability": "Available only in select countries (country specified)",
+      "riskNote": "Requires a payment method; free year auto-renews after expiration (US Pro $19.99/month). Cancel before expiration; Hong Kong and Macau not included.",
+      "sourceQuote": "US college students get Google AI Pro free for 12 months if they claim by December 31, 2026, then it costs $19.99 a month.",
+      "sourceTier": "C",
+      "sourceUrl": "https://startupcredits.fyi/blog/gemini-for-students/",
+      "status": "进行中",
+      "steps": [
+        "Open one.google.com/ai-student",
+        "Verify student status via SheerID and add a payment method to subscribe"
+      ],
+      "subcategory": "Membership trial",
+      "tier": "S",
+      "title": "Google Gemini Students Free 1 Year (December 31 deadline to claim)"
+    },
+    {
+      "id": 818,
+      "benefit": "New account gets 40 free Credits, no card required, can generate about 40 images",
+      "category": "overseas",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "OpenArt new account",
+      "regionAvailability": "Requires overseas IP",
+      "riskNote": "One-time quota does not refresh daily; video generation requires paid plan",
+      "sourceQuote": "As of December 29, 2026, you get 40 free OpenArt credits by opening a new account, with no credit card",
+      "sourceTier": "C",
+      "sourceUrl": "https://aliteq.com/openart-free-credits?v=dec29",
+      "status": "进行中",
+      "steps": [
+        "Sign up for a new OpenArt account",
+        "Use 40 free Credits to generate images"
+      ],
+      "subcategory": "Generation credits",
+      "tier": "S",
+      "title": "OpenArt new account gets 40 free Credits, no card required"
+    },
+    {
+      "id": 819,
+      "benefit": "Complete real-name verification for 100M free Tokens daily, 1M context, no card required",
+      "category": "freetoken",
+      "costType": "qualified",
+      "deadline": "2026-12-31T15:59:59.000Z",
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "Qiniu Cloud account with real-name verification completed",
+      "regionAvailability": "Available worldwide",
+      "riskNote": "Resets daily at 0:00 with no rollover; once exhausted, requests are rejected directly with no automatic charge. Expires at 23:59 on December 31 — do not top up solely to upgrade to the 1B tier.",
+      "sourceQuote": "完成实名认证，每日免费 1 亿 Token；活动期 2026 年 10 月 24 日至 12 月 31 日 23:59",
+      "sourceTier": "B",
+      "sourceUrl": "https://blog.8ooc.cn/posts/qiniu-conatus-free-100m-tokens/",
+      "status": "进行中",
+      "steps": [
+        "Complete real-name verification on a Qiniu Cloud account, then activate the Conatus free quota",
+        "Create an API Key and call qiniu/conatus-free"
+      ],
+      "subcategory": "AI credits",
+      "tier": "S",
+      "title": "Qiniu Cloud Conatus: 100M Free Tokens Daily with Real-Name Verification, Through December 31"
+    },
+    {
+      "id": 820,
+      "benefit": "Free tier: ~10M DeepSeek V4.1 Flash Tokens weekly, no credit card required, GitHub login",
+      "category": "freetoken",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "GitHub account login",
+      "regionAvailability": "Requires overseas IP",
+      "riskNote": "Approximate figures based on cache hit rate; volatile promotion subject to official terms",
+      "sourceQuote": "信源：懒猫 AI。免费档每周约 1000 万 DeepSeek V4.1 Flash Token（按 95.5% 缓存命中折算），无需绑卡，用 GitHub 登录",
+      "sourceTier": "C",
+      "sourceUrl": "https://lanmao.ai/go/dl-new-free-deepseek-10m-tokens-weekly",
+      "status": "进行中",
+      "steps": [
+        "Log in to dl.new with GitHub",
+        "Use weekly free Token quota, resets Mondays 08:00 Beijing Time"
+      ],
+      "subcategory": "AI Credits",
+      "tier": "S",
+      "title": "dl.new Free Tier: ~10M DeepSeek Tokens per Week"
+    },
+    {
+      "id": 821,
+      "benefit": "New users get 30 credits on registration, valid for 30 days, usable for API calls",
+      "category": "freetoken",
+      "costType": "qualified",
+      "deadline": null,
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "New users of MOSS Open Platform",
+      "regionAvailability": "Available worldwide",
+      "riskNote": "Valid within 30 days after receipt",
+      "sourceQuote": "信源：懒猫 AI。MOSS 开放平台新用户注册即可领取 30 积分，到账后 30 天内有效，可用于 API 调用",
+      "sourceTier": "C",
+      "sourceUrl": "https://lanmao.ai/go/moss-open-platform-newuser-30-points",
+      "status": "进行中",
+      "steps": [
+        "Register on MOSS Open Platform",
+        "Claim 30 credits for API calls"
+      ],
+      "subcategory": "AI credits",
+      "tier": "S",
+      "title": "MOSS Open Platform: New Users Get 30 Credits on Registration"
+    },
+    {
+      "id": 822,
+      "benefit": "Complete real-name authentication to claim 1 billion Spark-X2.6 Tokens; year-end campaign through December 31",
+      "category": "freetoken",
+      "costType": "qualified",
+      "deadline": "2026-12-31T15:59:59.000Z",
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "iFlytek Open Platform individual real-name authentication",
+      "regionAvailability": "Available worldwide",
+      "riskNote": "The claim popup may default to auto pay-as-you-go billing once the quota is exhausted; be sure to manually opt out; Spark-X2.6 only",
+      "sourceQuote": "信源：free-llm-intel。讯飞开放平台年终页注册即享「星火 X2.6 10 亿 Tokens」，活动时间 2026-11-17 至 2026-12-31 23:59，要求完成个人实名认证",
+      "sourceTier": "B",
+      "sourceUrl": "https://shop.coolhs.com/blog/china-cloud-api-free-tokens-mega-roundup",
+      "status": "进行中",
+      "steps": [
+        "Register and complete real-name authentication on the iFlytek Open Platform",
+        "Claim 1 billion Tokens on the year-end campaign page and create an app in the Xingchen MaaS console to call"
+      ],
+      "subcategory": "AI credits",
+      "tier": "S",
+      "title": "iFlytek Xingchen Real-Name Claim 1 Billion Spark-X2.6 Tokens Through December 31"
+    },
+    {
+      "id": 823,
+      "benefit": "100 Free API Calls Daily — Try Selected Models from the Model Plaza",
+      "category": "freetoken",
+      "costType": "free",
+      "deadline": null,
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "Gitee Account",
+      "regionAvailability": "Available worldwide",
+      "riskNote": "Daily usage limits are subject to the platform",
+      "sourceQuote": "信源：懒猫 AI。每日 100 次免费 API 调用，可体验模型广场中的精选模型",
+      "sourceTier": "C",
+      "sourceUrl": "https://lanmao.ai/go/gitee-ai",
+      "status": "进行中",
+      "steps": [
+        "Register for Gitee AI Model Ark",
+        "Use 100 Free API Calls Daily"
+      ],
+      "subcategory": "AI Quota",
+      "tier": "S",
+      "title": "Gitee AI Model Ark: 100 Free Daily API Calls"
+    },
+    {
+      "id": 824,
+      "benefit": "Open your first checking account for $300; open your first savings account at the same time for another $100, up to $400 total",
+      "category": "bank",
+      "costType": "qualified",
+      "deadline": "2027-01-01T04:59:59.000Z",
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "US customers who have not held a Citizens personal checking/savings account in the past 6 months",
+      "regionAvailability": "US only",
+      "riskNote": "US account-opening eligibility only (US identity/tax ID etc. required); most readers in China do not qualify. Accounts must stay funded and active through the payout date",
+      "sourceQuote": "To earn a $300 Checking bonus, open your first personal checking account between 11/30/26 and 12/31/26 and have at least one single direct deposit of $500 or more",
+      "sourceTier": "A",
+      "sourceUrl": "https://www.citizensbank.com/promo/checking/gpb-2026-q4.aspx",
+      "status": "进行中",
+      "steps": [
+        "Open your first checking account online by December 31",
+        "Make a single direct deposit of $500 or more within 60 days; open your first savings account the same day and deposit $350 or more each month for 3 consecutive months"
+      ],
+      "subcategory": "",
+      "tier": "pick",
+      "title": "Citizens Bank Account Opening Bonus Up to $400"
+    },
+    {
+      "id": 825,
+      "benefit": "New customers $300 cloud credit 90 days, plus Always Free e2-micro virtual machine",
+      "category": "cloud",
+      "costType": "card",
+      "deadline": null,
+      "discoveredAt": "2026-12-29T01:03:48.795Z",
+      "eligibility": "Google Cloud new customers",
+      "regionAvailability": "Requires overseas payment method",
+      "riskNote": "Requires card binding, overage usage will incur fees, subject to official trial terms",
+      "sourceQuote": "Google Cloud | $300 credit, plus an always-free e2-micro VM | 90 days for the credit | Yes",
+      "sourceTier": "C",
+      "sourceUrl": "https://easyhosting.app/articles/free-vps-credits-and-trials/",
+      "status": "进行中",
+      "steps": [
+        "Sign up for Google Cloud free trial",
+        "Use $300 credit within 90 days"
+      ],
+      "subcategory": "",
+      "tier": "pick",
+      "title": "Google Cloud New Users $300 Credit 90 Days"
     }
   ]
 }
